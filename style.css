@@ -1,0 +1,230 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND VIDEO */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* TOP SECTION (FULL SCREEN HERO) */
+.top {
+  height: 100vh;
+  width: 100%;
+  color: white;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding: 20px 60px;
+  justify-content: space-between;
+}
+
+/* PORTFOLIO TITLE */
+.top .port {
+  font-size: 4em;
+  font-weight: bold;
+  color: red;
+
+}
+
+/* NAVIGATION MENU */
+.about {
+  display: flex;
+  gap: 60px;
+  font-size: 1.3em;
+  font-style: italic;
+  cursor: pointer;
+}
+
+.about p:hover {
+  color: rgb(255, 81, 0);
+  transition: 0.3s;
+}
+
+/* HELLO + NAME CENTER TEXT */
+.center {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hello {
+  font-size: 65px;
+  color: rgb(242, 8, 8);
+}
+
+.zunaid {
+  font-size: 42px;
+  color: white;
+  font-style: italic;
+}
+
+/* ABOUT ME SECTION */
+.me {
+  background-color: rgb(2, 14, 57);
+  width: 100%;
+  color: red;
+  padding: 15vh 0;
+  text-align: center;
+}
+
+#heading {
+  font-size: 46px;
+  color: red;
+  margin-bottom: 20px;
+}
+
+/* ABOUT ME TEXT LINES */
+.notme {
+  color: wheat;
+  font-size: 25px;
+  font-style: italic;
+  width: fit-content;
+  margin: auto;
+  text-align: center;
+  line-height: 1.6em;
+}
+
+/* Extra (if needed later) */
+#techno {
+  font-size: 30px;
+}
+.lang{
+    font-weight: 400;
+     font-size: 26px;
+  color: red;       
+  font-style: italic;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: rgb(2, 14, 57);
+}
+/* SKILLS / LOGO SECTION */
+.logo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  text-align: center;
+  justify-items: center;
+  align-items: center;
+  background-color: rgb(2, 14, 57);
+  padding: 60px 0;
+}
+
+.logo img {
+  width: 120px;
+  height: auto;
+}
+
+.java, .js, .html, .css {
+  color: wheat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.skills{
+  font-style: italic;
+  font-size:55px;
+    color: red;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+   background-color: rgb(2, 14, 57);
+  
+}
+.box{
+   width: 65%;
+ 
+   background-color: rgba(255, 255, 255, 0.1);
+   margin: 30px auto;  /* centers the box */
+   border-radius: 15px;
+   border: none;
+   color: white;
+   padding: 40px 20px;
+}
+/* CIRCULAR SKILL BARS */
+.circular-skills {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px; /* space from heading/description */
+}
+
+
+.circle {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 20px;
+}
+
+.circle-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.circle-fill {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  clip: rect(0px, 120px, 120px, 60px); /* half circle clip */
+  background-color: red;
+  border-radius: 50%;
+  transform: rotate(0deg);
+  transform-origin: center center;
+  transition: transform 2s ease-in-out;
+}
+
+.circle-cover {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  background-color: rgb(2, 14, 57);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+}
+.circle-cover .percentage {
+  font-size: 14px;
+  margin-top: 5px;
+  color: rgb(255, 81, 0); /* make percentage stand out */
+}
+
+.circle-cover span {
+  display: block;
+}
+
+
+#rest{
+  background-color:rgb(2, 14, 57) ;
+  padding-bottom: 150px;
+}
+#para{
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      color: rgb(70, 219, 221);
+}
+
+
