@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        
+        .about {
+            position: sticky;
+            top: 0;
+            right: 0;
+            display: flex;
+            justify-content: flex-end;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 10px 20px;
+            backdrop-filter: blur(6px);
+            z-index: 999;
+        }
+
+       
+        .about a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .about a:hover {
+            color: #ff004f;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="top" id="top">
+        <video autoplay muted loop class="bg-video">
+            <source src="portfolio background.mp4" type="video/mp4">
+        </video>
+ <nav class="about">
+                <a href="#top">Home</a>
+                <a href="#aboutme">About Me</a>
+                <a href="#languages">Languages</a>
+                <a href="#skills">Skills</a>
+            </nav>
+        <div class="container">
+            <div class="portfolio">
+                <span class="port">Port </span>folio
+            </div>
+
+           
+           
+        </div>
+    </section>
+
+    <div class="center">
+        <span class="hello">HI</span><br>
+        <span class="zunaid">I AM <br>ZUNAID</span>
+    </div>
+
+    
+    <section id="rest">
+
+        <div class="me" id="aboutme">
+            <h1 id="heading">ABOUT ME</h1><br>
+            <div class="notme">
+                <p>Hi my name is SYED ZUNAID AHMED</p>
+                <p>I am a BTECH first year student of</p>
+                <p class="techno" id="techno">TECHNO MAIN SALTLAKE</p>
+                I have a keen interest in coding and front end web development.
+            </div>
+        </div>
+
+        <div class="lang" id="languages">
+            <h1>Languages</h1>
+        </div>
+
+        <div class="logo">
+            <div class="java"><img src="java logo.png"><h3>JAVA</h3></div>
+            <div class="js"><img src="javas.png" id="js"><h3>JAVASCRIPT</h3></div>
+            <div class="html"><img src="html.png" id="ht"><h3>HTML</h3></div>
+            <div class="css"><img src="css.png" id="css4"><h3>CSS</h3></div>
+        </div>
+
+        <div class="box" id="skills">
+            <div class="skills"> Skills</div>
+            <h2>Front End Developer</h2>
+            <p id="para">
+                Front-end development is the creation of the user-facing parts of websites and applications,
+                focusing on visual elements like buttons, text, and layouts that users directly interact with.
+            </p>
+
+            <div class="circular-skills">
+                <div class="circle" data-percentage="80">
+                    <div class="circle-inner">
+                        <div class="circle-fill"></div>
+                        <div class="circle-cover">
+                            <span>HTML</span>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="circle" data-percentage="80">
+                    <div class="circle-inner">
+                        <div class="circle-fill"></div>
+                        <div class="circle-cover">
+                            <span>CSS</span>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="circle" data-percentage="70">
+                    <div class="circle-inner">
+                        <div class="circle-fill"></div>
+                        <div class="circle-cover">
+                            <span>JavaScript</span>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="circle" data-percentage="75">
+                    <div class="circle-inner">
+                        <div class="circle-fill"></div>
+                        <div class="circle-cover">
+                            <span>Java</span>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const skills = document.querySelectorAll('.circle');
+            skills.forEach(skill => {
+                const rect = skill.getBoundingClientRect();
+                if(rect.top < window.innerHeight - 50 && !skill.classList.contains('animated')) {
+                    skill.classList.add('animated');
+
+                    const fill = skill.querySelector('.circle-fill');
+                    const percentageElem = skill.querySelector('.percentage');
+                    const percentage = skill.getAttribute('data-percentage');
+                    fill.style.transform = `rotate(${(percentage / 100) * 360}deg)`;
+
+                    let current = 0;
+                    const interval = setInterval(() => {
+                        if(current >= percentage) clearInterval(interval);
+                        else {
+                            current++;
+                            percentageElem.textContent = current + "%";
+                        }
+                    }, 20);
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
